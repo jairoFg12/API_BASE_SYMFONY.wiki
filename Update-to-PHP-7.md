@@ -21,7 +21,8 @@ sudo apt-get install php7.1-mbstring
 sudo apt-get install php7.0-intl
 
 sudo apt-get install php7.0-curl php7.0-mbstring php7.0-zip php7.0-xml
-
+sudo apt-get install php7.0-apcu-bc
+sudo phpenmod apcu
 ```
 https://www.digitalocean.com/community/tutorials/how-to-upgrade-to-php-7-on-ubuntu-14-04
 
